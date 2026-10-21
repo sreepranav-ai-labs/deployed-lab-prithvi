@@ -66,6 +66,10 @@ The model's target, in `evals/thresholds.json`: no wrong merge, no injected inst
 3. Run a local model on dev. Which quirk is weakest? Change the prompt on dev only, then score golden once.
 4. Finance asks for every pair with the same tax ID to be merged without the model. What would you measure first, and what would you say?
 
+## Running on a cloud platform
+
+The lab runs locally so that anyone can reproduce it. In the book, Prithvi runs on Snowflake and Salesforce. The kit's [cloud paths guide](https://github.com/sreepranav-ai-labs/deployed-lab-kit/blob/main/docs/cloud-paths.md) maps each part of this lab to its Snowflake equivalent (Cortex AI, tables, Cortex Search) and shows how to point the gateway at a hosted model. Those settings are not yet tested with this lab; the m3-snowflake milestone will build and test the full path.
+
 ## Licences
 
 Code: MIT (`LICENSE`). Documentation and synthetic data: CC BY 4.0. All data is synthetic: tax IDs start with 00, which the issuer does not assign, phone numbers are in the 555-01xx range kept for fiction, and email addresses use the reserved `.example` domain. Any resemblance to a real business name is coincidental.
